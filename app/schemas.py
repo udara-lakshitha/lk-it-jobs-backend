@@ -36,3 +36,13 @@ class AnalyticsResponse(BaseModel):
     top_companies: List[dict]
 
 AnalyticsSummary = AnalyticsResponse
+
+class MonthlyCount(BaseModel):
+    month: str
+    count: int
+
+
+class CompanyStat(BaseModel):
+    company_name: str
+    job_count: int
+    latest_posted: Optional[datetime] = None
